@@ -226,12 +226,11 @@ html[data-theme="dark"] .icon-sun {
 .portrait {
   display: block;
   width: 230px;
-  height: 230px;
+  height: auto;
   margin: 0 auto 20px;
   border: 6px solid var(--soft);
-  border-radius: 50%;
+  border-radius: 14px;
   background: var(--soft);
-  object-fit: cover;
 }
 
 .eyebrow {
@@ -646,7 +645,7 @@ p:last-child {
 
   .portrait {
     width: 180px;
-    height: 180px;
+    height: auto;
     border-width: 5px;
   }
 
